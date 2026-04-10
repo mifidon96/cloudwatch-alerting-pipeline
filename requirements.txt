@@ -1,0 +1,10 @@
+# No external dependencies required.
+# handler.py uses only:
+#   - boto3       (provided by the Lambda runtime)
+#   - urllib      (Python stdlib)
+#   - json        (Python stdlib)
+#   - logging     (Python stdlib)
+#
+# If you later want to use the requests library instead of urllib,
+# uncomment below and update the packaging step in the CI pipeline:
+# requests==2.31.0
